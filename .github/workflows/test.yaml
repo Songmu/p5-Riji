@@ -12,7 +12,7 @@ jobs:
     permissions:
       contents: read
     steps:
-    - uses: shogo82148/actions-setup-perl@b61fd6db748050f91bedd4d72ad5e404b5177cc0 # v1.44.1
+    - uses: shogo82148/actions-setup-perl@5ea674d4659deeadfc66a192e90a239404c012f2 # v1.44.6
     - name: list available perl versions
       id: set-matrix
       shell: perl {0}
@@ -38,7 +38,7 @@ jobs:
       with:
         persist-credentials: false
     - name: Setup perl
-      uses: shogo82148/actions-setup-perl@b61fd6db748050f91bedd4d72ad5e404b5177cc0 # v1.44.1
+      uses: shogo82148/actions-setup-perl@5ea674d4659deeadfc66a192e90a239404c012f2 # v1.44.6
       with:
         perl-version: ${{ matrix.perl }}
     - env:
